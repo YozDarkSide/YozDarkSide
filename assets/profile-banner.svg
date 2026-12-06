@@ -1,126 +1,143 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Alwi Mubrom - Software and Tools Builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Alwi Mubrom - Software and Systems Builder">
   <defs>
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F1115"/>
-      <stop offset="55%" stop-color="#141820"/>
-      <stop offset="100%" stop-color="#0D1016"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D131F"/>
     </linearGradient>
-    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <linearGradient id="waveA" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.85"/>
     </linearGradient>
-    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.06"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    <linearGradient id="waveB" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B0F17" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowSky" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="300" rx="14"/>
     </clipPath>
   </defs>
 
   <style>
-    .title {
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      fill: #94A3B8;
+    }
+    .headline {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 46px;
-      font-weight: 800;
+      font-size: 40px;
+      font-weight: 750;
+      letter-spacing: -0.025em;
       fill: #F8FAFC;
+    }
+    .headline-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 40px;
+      font-weight: 300;
       letter-spacing: -0.02em;
+      fill: #CBD5E1;
     }
-    .handle {
+    .disciplines {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 16px;
-      font-weight: 600;
-      fill: #34D399;
-    }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 19px;
-      font-weight: 400;
-      fill: #A1A1AA;
-    }
-    .chip-text {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
       font-size: 13px;
-      font-weight: 600;
-      fill: #E4E4E7;
+      fill: #94A3B8;
+      letter-spacing: 0.03em;
     }
-    .status-text {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 12px;
-      font-weight: 600;
-      fill: #A7F3D0;
-      letter-spacing: 0.04em;
+    .sep {
+      fill: #334155;
     }
-    @keyframes pulseRing {
-      0% { transform: scale(1); opacity: 0.75; }
-      70% { transform: scale(2.2); opacity: 0; }
-      100% { transform: scale(2.2); opacity: 0; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
     }
-    @keyframes scanLine {
-      0% { transform: translateX(-360px); opacity: 0.2; }
-      50% { opacity: 1; }
-      100% { transform: translateX(1200px); opacity: 0.2; }
-    }
-    @keyframes floatSoft {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    .ring {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: pulseRing 2.6s ease-out infinite;
-    }
-    .beam {
-      animation: scanLine 5.5s ease-in-out infinite;
-    }
-    .orb {
-      animation: floatSoft 6s ease-in-out infinite;
+    .cursor {
+      animation: blink 1.15s steps(1, end) infinite;
     }
   </style>
 
-  <g clip-path="url(#cardClip)">
-    <rect width="1200" height="340" fill="url(#bgGrad)"/>
-    <rect width="1200" height="340" fill="url(#dotGrid)"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
 
-    <!-- Subtle ambient geometry -->
-    <g class="orb">
-      <circle cx="1030" cy="115" r="120" fill="#10B981" fill-opacity="0.06"/>
-      <circle cx="1030" cy="115" r="82" fill="none" stroke="#34D399" stroke-opacity="0.16" stroke-width="1"/>
-      <circle cx="1030" cy="115" r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
-      <rect x="996" y="81" width="68" height="68" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    <!-- Fine architectural grid lines -->
+    <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+      <line x1="0" y1="75" x2="1200" y2="75"/>
+      <line x1="0" y1="150" x2="1200" y2="150"/>
+      <line x1="0" y1="225" x2="1200" y2="225"/>
+      <line x1="300" y1="0" x2="300" y2="300"/>
+      <line x1="600" y1="0" x2="600" y2="300"/>
+      <line x1="900" y1="0" x2="900" y2="300"/>
     </g>
 
-    <!-- Status pill -->
-    <rect x="52" y="38" width="290" height="32" rx="16" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35"/>
-    <circle class="ring" cx="68" cy="54" r="5" fill="#34D399"/>
-    <circle cx="68" cy="54" r="4.5" fill="#34D399"/>
-    <text x="84" y="58" class="status-text">OPEN TO PRACTICAL ENGINEERING</text>
+    <!-- Soft ambient glow top-right -->
+    <circle cx="1030" cy="80" r="280" fill="url(#glowSky)"/>
+    <circle cx="910" cy="215" r="260" fill="url(#glowEmerald)"/>
 
-    <!-- Name & handle -->
-    <text x="52" y="132" class="title">Alwi Mubrom</text>
-    <text x="382" y="130" class="handle">@YozDarkSide</text>
+    <!-- Animated area fill under primary wave -->
+    <path fill="url(#waveFill)">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M480,230 C640,165 760,260 920,175 C1040,112 1120,175 1200,130 L1200,300 L480,300 Z;
+                M480,210 C650,255 780,145 930,195 C1050,235 1130,120 1200,155 L1200,300 L480,300 Z;
+                M480,230 C640,165 760,260 920,175 C1040,112 1120,175 1200,130 L1200,300 L480,300 Z"/>
+    </path>
 
-    <!-- Tagline -->
-    <text x="52" y="176" class="subtitle">Building practical software, developer tools, automation systems, and clean interfaces.</text>
+    <!-- Secondary animated wave -->
+    <path fill="none" stroke="url(#waveB)" stroke-width="1.4">
+      <animate attributeName="d" dur="11s" repeatCount="indefinite"
+        values="M440,250 C610,195 750,110 910,185 C1030,242 1120,145 1200,175;
+                M440,225 C620,145 770,235 920,155 C1040,95 1130,190 1200,145;
+                M440,250 C610,195 750,110 910,185 C1030,242 1120,145 1200,175"/>
+    </path>
 
-    <!-- Focus chips -->
-    <g transform="translate(52, 224)">
-      <rect x="0" y="0" width="166" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
-      <text x="16" y="23" class="chip-text">Software &amp; CLI Tools</text>
+    <!-- Primary animated wave -->
+    <path id="mainWave" fill="none" stroke="url(#waveA)" stroke-width="2.2">
+      <animate attributeName="d" dur="9s" repeatCount="indefinite"
+        values="M480,230 C640,165 760,260 920,175 C1040,112 1120,175 1200,130;
+                M480,210 C650,255 780,145 930,195 C1050,235 1130,120 1200,155;
+                M480,230 C640,165 760,260 920,175 C1040,112 1120,175 1200,130"/>
+    </path>
 
-      <rect x="180" y="0" width="166" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
-      <text x="196" y="23" class="chip-text">Web &amp; UI Engineering</text>
+    <!-- Subtle accent wave -->
+    <path fill="none" stroke="#34D399" stroke-opacity="0.22" stroke-width="1">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M560,265 C710,225 830,135 980,205 C1080,252 1140,185 1200,200;
+                M560,240 C700,165 840,245 980,170 C1085,118 1145,215 1200,170;
+                M560,265 C710,225 830,135 980,205 C1080,252 1140,185 1200,200"/>
+    </path>
 
-      <rect x="360" y="0" width="178" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
-      <text x="376" y="23" class="chip-text">Automation &amp; Systems</text>
+    <!-- Left typography block -->
+    <text x="56" y="64" class="eyebrow">ALWI MUBROM  /  @YOZDARKSIDE</text>
+    <rect x="300" y="53" width="7" height="13" rx="1" fill="#34D399" class="cursor"/>
 
-      <rect x="552" y="0" width="162" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
-      <text x="568" y="23" class="chip-text">AI Agent Workflows</text>
-    </g>
+    <text x="56" y="130" class="headline">Building tools &amp; systems</text>
+    <text x="56" y="178" class="headline-sub">designed to stay useful.</text>
 
-    <!-- Animated bottom scan beam -->
-    <rect x="0" y="336" width="1200" height="4" fill="#1E293B"/>
-    <rect class="beam" x="0" y="336" width="360" height="4" fill="url(#lineGrad)"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+    <!-- Discipline line -->
+    <text x="56" y="246" class="disciplines">Developer Utilities</text>
+    <circle cx="222" cy="242" r="2" class="sep"/>
+    <text x="236" y="246" class="disciplines">Web Interfaces</text>
+    <circle cx="364" cy="242" r="2" class="sep"/>
+    <text x="378" y="246" class="disciplines">Automation</text>
+    <circle cx="474" cy="242" r="2" class="sep"/>
+    <text x="488" y="246" class="disciplines">AI Guardrails</text>
+
+    <!-- Crisp subtle frame border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="13.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
   </g>
 </svg>
