@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Alwi Mubrom - Software and Tools Builder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F1115"/>
+      <stop offset="55%" stop-color="#141820"/>
+      <stop offset="100%" stop-color="#0D1016"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      fill: #F8FAFC;
+      letter-spacing: -0.02em;
+    }
+    .handle {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 16px;
+      font-weight: 600;
+      fill: #34D399;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 19px;
+      font-weight: 400;
+      fill: #A1A1AA;
+    }
+    .chip-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      fill: #E4E4E7;
+    }
+    .status-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      fill: #A7F3D0;
+      letter-spacing: 0.04em;
+    }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      70% { transform: scale(2.2); opacity: 0; }
+      100% { transform: scale(2.2); opacity: 0; }
+    }
+    @keyframes scanLine {
+      0% { transform: translateX(-360px); opacity: 0.2; }
+      50% { opacity: 1; }
+      100% { transform: translateX(1200px); opacity: 0.2; }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseRing 2.6s ease-out infinite;
+    }
+    .beam {
+      animation: scanLine 5.5s ease-in-out infinite;
+    }
+    .orb {
+      animation: floatSoft 6s ease-in-out infinite;
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#dotGrid)"/>
+
+    <!-- Subtle ambient geometry -->
+    <g class="orb">
+      <circle cx="1030" cy="115" r="120" fill="#10B981" fill-opacity="0.06"/>
+      <circle cx="1030" cy="115" r="82" fill="none" stroke="#34D399" stroke-opacity="0.16" stroke-width="1"/>
+      <circle cx="1030" cy="115" r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1"/>
+      <rect x="996" y="81" width="68" height="68" rx="14" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.2"/>
+    </g>
+
+    <!-- Status pill -->
+    <rect x="52" y="38" width="290" height="32" rx="16" fill="#10B981" fill-opacity="0.12" stroke="#10B981" stroke-opacity="0.35"/>
+    <circle class="ring" cx="68" cy="54" r="5" fill="#34D399"/>
+    <circle cx="68" cy="54" r="4.5" fill="#34D399"/>
+    <text x="84" y="58" class="status-text">OPEN TO PRACTICAL ENGINEERING</text>
+
+    <!-- Name & handle -->
+    <text x="52" y="132" class="title">Alwi Mubrom</text>
+    <text x="382" y="130" class="handle">@YozDarkSide</text>
+
+    <!-- Tagline -->
+    <text x="52" y="176" class="subtitle">Building practical software, developer tools, automation systems, and clean interfaces.</text>
+
+    <!-- Focus chips -->
+    <g transform="translate(52, 224)">
+      <rect x="0" y="0" width="166" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="16" y="23" class="chip-text">Software &amp; CLI Tools</text>
+
+      <rect x="180" y="0" width="166" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="196" y="23" class="chip-text">Web &amp; UI Engineering</text>
+
+      <rect x="360" y="0" width="178" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="376" y="23" class="chip-text">Automation &amp; Systems</text>
+
+      <rect x="552" y="0" width="162" height="36" rx="8" fill="#FFFFFF" fill-opacity="0.05" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <text x="568" y="23" class="chip-text">AI Agent Workflows</text>
+    </g>
+
+    <!-- Animated bottom scan beam -->
+    <rect x="0" y="336" width="1200" height="4" fill="#1E293B"/>
+    <rect class="beam" x="0" y="336" width="360" height="4" fill="url(#lineGrad)"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  </g>
+</svg>
