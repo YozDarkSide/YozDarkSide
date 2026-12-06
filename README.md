@@ -1,4 +1,4 @@
-![Alwi Mubrom: Software and Systems Builder](assets/profile-banner.svg)
+![Alwi Mubrom: Software and Systems Builder](assets/hero-banner.svg)
 
 # Alwi Mubrom (`@YozDarkSide`)
 
